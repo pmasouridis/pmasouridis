@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Panagiotis 👋
 
-<!--
-**pmasouridis/pmasouridis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Developer focused on modern, responsive web interfaces.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+HTML • CSS • JavaScript • React • Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects
+- Portfolio Website
+- Landing Pages
+- Web Apps
+
+### 📫 Contact
+LinkedIn | Portfolio
