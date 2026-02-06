@@ -3,12 +3,13 @@
 Front-End Developer focused on modern, responsive web interfaces.
 
 ### 🛠 Tech Stack
-HTML • CSS • JavaScript • React • Git
+HTML5 • CSS3 • JavaScript (ES6+) • React • Git
 
 ### 🚀 Projects
 - Portfolio Website
-- Landing Pages
-- Web Apps
+- Responsive Landing Page
+- Web App with API integration
 
 ### 📫 Contact
-LinkedIn | Portfolio
+- LinkedIn: https://www.linkedin.com/in/panagiotis-masouridis/
+- Portfolio:
