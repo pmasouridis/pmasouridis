@@ -12,4 +12,4 @@ HTML5 • CSS3 • JavaScript (ES6+) • React • Git
 
 ### 📫 Contact
 - LinkedIn: https://www.linkedin.com/in/panagiotis-masouridis/
-- Portfolio:
+- Portfolio: https://pmasoo-portfolio.netlify.app/
